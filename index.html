@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إدارة محل قطع غيار</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>إدارة قطع الغيار</h1>
+        <form id="product-form">
+            <input type="hidden" id="product-id">
+            <input type="text" id="product-name" placeholder="اسم القطعة" required>
+            <input type="number" id="purchase-price" placeholder="سعر الشراء" required>
+            <input type="number" id="sale-price" placeholder="سعر البيع" required>
+            <button type="submit" id="submit-btn">إضافة</button>
+        </form>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="البحث عن قطعة...">
+        </div>
+        <h3 id="total-profit"></h3>
+        <table id="product-table">
+            <thead>
+                <tr>
+                    <th>اسم القطعة</th>
+                    <th>سعر الشراء</th>
+                    <th>سعر البيع</th>
+                    <th>الربح</th>
+                    <th>إجراء</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
